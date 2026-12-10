@@ -8,4 +8,4 @@ Fotoğraf İsimlendir (PWA)
 ​sw.js
 ​icon.svg
 ​3. Depo ayarlarından Settings > Pages bölümüne girin, Source kısmından Deploy from a branch ve main dalını seçip kaydedin.
-​4. Oluşan GitHub Pages adresini Android Chrome veya iOS Safari üzerinden açarak "Ana Ekrana Ekle" seçeneği ile telefonunuza uygulama olarak yükleyin.
+​4. Uygulama açıldığında her kullanıcı kendi ücretsiz Google Gemini API anahtarını (AIzaSy...) tek seferlik olarak girer; anahtar yalnızca kullanıcının cihazında saklanır.
