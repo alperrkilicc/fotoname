@@ -1,4 +1,4 @@
-const CACHE_NAME = 'fotograf-isimlendir-v1.0.2';
+const CACHE_NAME = 'fotograf-isimlendir-v1.0.3';
 
 const CORE_ASSETS = [
   './',
@@ -41,7 +41,6 @@ self.addEventListener('fetch', (event) => {
   if (event.request.method !== 'GET') return;
 
   const url = new URL(event.request.url);
-  // Yapay zekâ isteklerini asla önbelleğe alma
   if (url.hostname.includes('generativelanguage.googleapis.com')) {
     return;
   }
