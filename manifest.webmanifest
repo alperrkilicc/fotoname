@@ -1,0 +1,32 @@
+{
+"name": "Fotoğraf İsimlendir",
+"short_name": "İsimlendir",
+"description": "Yapay zekâ destekli toplu fotoğraf metin okuma ve dosyalandırma uygulaması",
+"start_url": "./",
+"scope": "./",
+"display": "standalone",
+"background_color": "#f8fafc",
+"theme_color": "#0f172a",
+"orientation": "any",
+"categories": ["productivity", "utilities"],
+"icons": [
+{
+"src": "./icon.svg",
+"sizes": "192x192",
+"type": "image/svg+xml",
+"purpose": "any"
+},
+{
+"src": "./icon.svg",
+"sizes": "512x512",
+"type": "image/svg+xml",
+"purpose": "any"
+},
+{
+"src": "./icon.svg",
+"sizes": "512x512",
+"type": "image/svg+xml",
+"purpose": "maskable"
+}
+]
+}
